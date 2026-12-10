@@ -21,6 +21,8 @@ vendor.false_touch_quality=38
 
 # Sensors
 persist.vendor.sensors.enable.mag_filter=true
-persist.vendor.sensors.mot_tap=false
+persist.vendor.sensors.mot_tap=true
+ro.vendor.sensors.mot_backlight=true
+ro.vendor.sensors.mot_ltv=true
 ro.vendor.sensors.glance_approach=false
 ro.vendor.sensors.prox_for_call=true
