@@ -70,6 +70,7 @@ $(call soong_config_set,qtipower,tap_to_wake_node,/sys/class/touchscreen/primary
 
 # Properties
 PRODUCT_PACKAGES += \
+    hardware.sku.XT2533-3.prop \
     hardware.sku.XT2533-4.prop \
     hardware.sku.XT2533-5.prop
 

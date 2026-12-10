@@ -4,6 +4,12 @@
 //
 
 prebuilt_etc {
+    name: "hardware.sku.XT2533-3.prop",
+    src: "hardware.sku.XT2533-3.prop",
+    product_specific: true,
+}
+
+prebuilt_etc {
     name: "hardware.sku.XT2533-4.prop",
     src: "hardware.sku.XT2533-4.prop",
     product_specific: true,
