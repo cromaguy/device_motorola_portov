@@ -16,6 +16,7 @@ vendor.display.svi.config=1
 vendor.display.svi.config_path=/vendor/etc/display/SVIConfig.xml
 
 # Fingerprint
+ro.vendor.hw.fps=true
 vendor.false_touch_quality=38
 
 # Sensors
