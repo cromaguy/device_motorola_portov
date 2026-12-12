@@ -53,6 +53,10 @@ PRODUCT_COPY_FILES += \
 # NFC
 TARGET_USES_ST_NFC := true
 
+# Secure element
+PRODUCT_PACKAGES += \
+    android.hardware.secure_element-service.thales
+
 # Overlays
 PRODUCT_PACKAGES += \
     FrameworksResDevice \
