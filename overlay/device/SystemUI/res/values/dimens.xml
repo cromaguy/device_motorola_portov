@@ -4,12 +4,16 @@
      SPDX-License-Identifier: Apache-2.0
 -->
 <resources>
-    <!-- Height of the status bar header bar when on Keyguard -->
-    <dimen name="status_bar_header_height_keyguard">@*android:dimen/status_bar_height</dimen>
+    <dimen name="burn_translate_y_max_top">0px</dimen>
 
     <dimen name="keyguard_indication_margin_bottom">6dp</dimen>
 
-    <!-- Location on the screen of the center of the physical power button. This is a reasonable
-    default that should be overridden by device-specific overlays. -->
+    <dimen name="ltps_burn_translate_y_max_bottom">1199px</dimen>
+
+    <!-- Location on the screen of the center of the physical power button. -->
     <dimen name="physical_power_button_center_screen_location_y">1004px</dimen>
+
+    <dimen name="real_rounded_corner_radius">100px</dimen>
+
+    <dimen name="rounded_corner_content_padding">30px</dimen>
 </resources>
