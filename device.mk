@@ -82,6 +82,10 @@ PRODUCT_PACKAGES += \
 PRODUCT_SOONG_NAMESPACES += \
     $(LOCAL_PATH)
 
+# Camera
+PRODUCT_PACKAGES += \
+    MotCamera5
+
 # VINTF
 ODM_MANIFEST_SKUS += d dn dne
 ODM_MANIFEST_D_FILES := $(LOCAL_PATH)/configs/vintf/sku/manifest_d.xml
